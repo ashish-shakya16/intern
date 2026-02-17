@@ -1,0 +1,49 @@
+Sample Earnings Call Transcript - TechCorp Q4 2025
+
+Operator: Good afternoon, and welcome to TechCorp's Fourth Quarter 2025 Earnings Conference Call. Today's call is being recorded.
+
+I'll now turn the call over to Sarah Johnson, CEO of TechCorp.
+
+Sarah Johnson (CEO):
+Thank you, and good afternoon everyone. I'm pleased to report strong results for Q4 2025. We delivered revenue of $127 million, representing 18% year-over-year growth, which exceeded our guidance range.
+
+Our operating margins improved to 22%, up from 19% in the prior year quarter, driven by operational efficiencies and favorable product mix. We're particularly encouraged by the momentum in our cloud services division, which grew 35% year-over-year and now represents 40% of total revenue.
+
+That said, I want to be transparent about the challenges we're seeing. The macroeconomic environment remains uncertain, particularly in Europe where we're experiencing slower enterprise spending. Supply chain constraints, while improving, continue to impact our hardware delivery timelines. We're also facing increased competition in our core markets, which is putting pressure on pricing.
+
+Despite these headwinds, we remain cautiously optimistic about 2026. We're making strategic investments in three key growth initiatives:
+
+First, we're expanding our AI-powered analytics platform, which has seen tremendous customer interest. We've signed 15 new enterprise contracts in Q4 alone.
+
+Second, we're entering the Southeast Asian market with a new regional headquarters in Singapore, targeting a $2 billion addressable market.
+
+Third, we're launching our next-generation security suite in Q2 2026, which addresses the growing demand for zero-trust architecture.
+
+Looking ahead to fiscal year 2026, we expect revenue in the range of $550 million to $580 million, representing 12% to 18% growth. We're targeting operating margins of 21% to 23%. Capital expenditures will be approximately $45 million, primarily for data center expansion and R&D facilities.
+
+We currently have capacity utilization at 82% across our manufacturing facilities. We're targeting 88% utilization by mid-year as we bring our new Texas facility online.
+
+In terms of cash flow, we generated $35 million in operating cash flow in Q4, and we're maintaining our quarterly dividend at $0.15 per share.
+
+Now I'll turn it over to questions.
+
+Analyst Question: Can you provide more color on the pricing pressure you mentioned?
+
+Sarah Johnson:
+Certainly. We're seeing increased competition from both established players and new entrants in the cloud management space. This has led to pricing compression of about 5-8% on new deals. However, we're offsetting this through value-added services and improved customer retention, which is at an all-time high of 95%.
+
+The competitive environment is challenging, but we believe our technology differentiation and customer relationships position us well.
+
+Analyst Question: What's your outlook on margins given the pricing pressure and increased R&D spend?
+
+CFO Mike Chen:
+Good question. While we do face near-term margin pressure from pricing and higher R&D investments, we expect to maintain margins in the 21-23% range through operational leverage. We're implementing automation initiatives that should reduce our cost of goods sold by 3-4% over the next 18 months.
+
+We're taking a measured approach to expense management while ensuring we don't sacrifice growth opportunities.
+
+Sarah Johnson (Closing Remarks):
+In summary, we delivered a strong Q4 and are positioned for solid growth in 2026, albeit in a more cautious environment. Our focus remains on execution, customer satisfaction, and strategic investments in high-growth areas.
+
+Thank you for your time today.
+
+Operator: This concludes today's conference call. Thank you for participating.
